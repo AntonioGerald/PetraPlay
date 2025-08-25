@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PetraPlay</string>
+    <string-array name="sort_options">
+        <item>A-Z</item>
+        <item>Z-A</item>
+    </string-array>
+
+</resources>
